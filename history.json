@@ -1274,6 +1274,21 @@
         "psal/anonymouth",
         "GameFoundry/B3DFramework"
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "repos": [
+        "TencentARC/GFPGAN",
+        "bumptech/glide",
+        "apache/dubbo-go",
+        "superfly/litefs",
+        "autofac/Autofac",
+        "lanbinleo/bili2text",
+        "basecamp/once",
+        "jaz303/tipsy",
+        "xhongc/ai_story",
+        "sleep3r/mtproto.zig"
+      ]
     }
   ]
 }
