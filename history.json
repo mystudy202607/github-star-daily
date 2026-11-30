@@ -1289,6 +1289,21 @@
         "xhongc/ai_story",
         "sleep3r/mtproto.zig"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "repos": [
+        "sindresorhus/awesome-nodejs",
+        "GyulyVGC/sniffnet",
+        "alibaba/zvec",
+        "PennyroyalTea/gibberlink",
+        "Tencent/teamai-cli",
+        "cf-pages/Telegraph-Image",
+        "Raimondi/delimitMate",
+        "cifertech/RF-Clown",
+        "p1neappleXpress/OpenFlux",
+        "hanmaoye/IDM-Activation-Script"
+      ]
     }
   ]
 }
