@@ -1304,6 +1304,21 @@
         "p1neappleXpress/OpenFlux",
         "hanmaoye/IDM-Activation-Script"
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "repos": [
+        "florinpop17/app-ideas",
+        "huggingface/agents-course",
+        "hashicorp/terraform-provider-azurerm",
+        "PaddlePaddle/VisualDL",
+        "hexops/mach",
+        "miroslavpejic85/mirotalk",
+        "usesend/useSend",
+        "bjarneo/cliamp",
+        "scala-native/scala-native",
+        "keajs/kea"
+      ]
     }
   ]
 }

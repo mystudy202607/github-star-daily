@@ -335,3 +335,12 @@
 [2026-11-30 14:37:21] 抽选 2026-11-30：sindresorhus/awesome-nodejs, GyulyVGC/sniffnet, alibaba/zvec, PennyroyalTea/gibberlink, Tencent/teamai-cli, cf-pages/Telegraph-Image, Raimondi/delimitMate, cifertech/RF-Clown, p1neappleXpress/OpenFlux, hanmaoye/IDM-Activation-Script
 [2026-11-30 14:37:21] 已保存 data.json（第 87 期，累计 870 条）
 [2026-11-30 14:37:21] index.html 已重新生成
+[2026-12-03 04:26:12] 开始刷新候选池...
+[2026-12-03 04:27:12] 区间 stars:>20000：候选池累计 5357 个
+[2026-12-03 04:28:15] 区间 stars:5000..20000：候选池累计 5373 个
+[2026-12-03 04:29:22] 区间 stars:2000..5000：候选池累计 5419 个
+[2026-12-03 04:30:28] 区间 stars:800..2000：候选池累计 5498 个
+[2026-12-03 04:30:28] 候选池刷新完成：5498 个唯一项目
+[2026-12-03 04:30:28] 抽选 2026-12-03：florinpop17/app-ideas, huggingface/agents-course, hashicorp/terraform-provider-azurerm, PaddlePaddle/VisualDL, hexops/mach, miroslavpejic85/mirotalk, usesend/useSend, bjarneo/cliamp, scala-native/scala-native, keajs/kea
+[2026-12-03 04:30:28] 已保存 data.json（第 88 期，累计 880 条）
+[2026-12-03 04:30:28] index.html 已重新生成
