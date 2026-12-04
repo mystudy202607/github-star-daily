@@ -1319,6 +1319,21 @@
         "scala-native/scala-native",
         "keajs/kea"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "repos": [
+        "massgravel/Microsoft-Activation-Scripts",
+        "lionsoul2014/ip2region",
+        "nesquena/hermes-webui",
+        "alievk/avatarify-python",
+        "shadowsocks/shadowsocks-libev",
+        "SadeghHayeri/GreenTunnel",
+        "koolshare/koolshare.github.io",
+        "GermanCoding/SyncTrayzor",
+        "ruyo/VRM4U",
+        "OwshenNetwork/owshen"
+      ]
     }
   ]
 }
