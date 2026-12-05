@@ -1334,6 +1334,21 @@
         "ruyo/VRM4U",
         "OwshenNetwork/owshen"
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "repos": [
+        "ultralytics/ultralytics",
+        "emilkowalski/skills",
+        "pandas-dev/pandas",
+        "hyperapp/hyperapp",
+        "camel-ai/camel",
+        "thunlp/OpenPrompt",
+        "google-deepmind/alphagenome",
+        "HuangCongQing/pcl-learning",
+        "tkfy920/qstock",
+        "Huntereb/Awoo-Installer"
+      ]
     }
   ]
 }
