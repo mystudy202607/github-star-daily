@@ -1349,6 +1349,21 @@
         "tkfy920/qstock",
         "Huntereb/Awoo-Installer"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "repos": [
+        "firecrawl/firecrawl",
+        "TapXWorld/ChinaTextbook",
+        "Huanshere/VideoLingo",
+        "mswjs/msw",
+        "NVlabs/instant-ngp",
+        "free-nodes/v2rayfree",
+        "j4wg/interview-coder-withoupaywall-opensource",
+        "groepl/Obsidian-Templates",
+        "NeteaseCloudMusicApiEnhanced/api-enhanced",
+        "white-cat/ThinkAndroid"
+      ]
     }
   ]
 }
