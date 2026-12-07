@@ -1364,6 +1364,21 @@
         "NeteaseCloudMusicApiEnhanced/api-enhanced",
         "white-cat/ThinkAndroid"
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "repos": [
+        "grokability/snipe-it",
+        "simplecov-ruby/simplecov",
+        "ARMmbed/mbed-os",
+        "zLanqing/codex-claude-academic-skills",
+        "saysky/ForestBlog",
+        "torakiki/pdfsam",
+        "InternLM/Tutorial",
+        "GhostManager/Ghostwriter",
+        "Neo23x0/auditd",
+        "trpc-group/trpc-agent-go"
+      ]
     }
   ]
 }
