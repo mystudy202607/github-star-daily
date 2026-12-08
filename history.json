@@ -1379,6 +1379,21 @@
         "Neo23x0/auditd",
         "trpc-group/trpc-agent-go"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "repos": [
+        "harry0703/MoneyPrinterTurbo",
+        "garrytan/gstack",
+        "jestjs/jest",
+        "langbot-app/LangBot",
+        "skyming/iOS-Performance-Optimization",
+        "NVlabs/edm",
+        "OpenImagingLab/FlashVSR",
+        "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "gitahead/gitahead",
+        "itext/itext-dotnet"
+      ]
     }
   ]
 }
