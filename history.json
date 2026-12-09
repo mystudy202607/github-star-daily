@@ -1394,6 +1394,21 @@
         "gitahead/gitahead",
         "itext/itext-dotnet"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "repos": [
+        "schollz/croc",
+        "xming521/WeClone",
+        "Tencent/vConsole",
+        "Jia-Ethan/codex-keysmith",
+        "Arekejoker/qwen21-nsfw-pose-skill",
+        "LazoVelko/Pokemon-Terminal",
+        "Hithink-Tech-Org/Financial-API",
+        "perplexityai/SPACE",
+        "ianhan/BitmapFonts",
+        "mmatyas/pegasus-frontend"
+      ]
     }
   ]
 }
