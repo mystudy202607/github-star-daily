@@ -362,3 +362,12 @@
 [2026-12-09 18:00:30] 抽选 2026-12-09：schollz/croc, xming521/WeClone, Tencent/vConsole, Jia-Ethan/codex-keysmith, Arekejoker/qwen21-nsfw-pose-skill, LazoVelko/Pokemon-Terminal, Hithink-Tech-Org/Financial-API, perplexityai/SPACE, ianhan/BitmapFonts, mmatyas/pegasus-frontend
 [2026-12-09 18:00:30] 已保存 data.json（第 94 期，累计 940 条）
 [2026-12-09 18:00:30] index.html 已重新生成
+[2026-12-10 21:21:08] 开始刷新候选池...
+[2026-12-10 21:22:00] 区间 stars:>20000：候选池累计 5501 个
+[2026-12-10 21:22:53] 区间 stars:5000..20000：候选池累计 5515 个
+[2026-12-10 21:23:47] 区间 stars:2000..5000：候选池累计 5559 个
+[2026-12-10 21:24:42] 区间 stars:800..2000：候选池累计 5638 个
+[2026-12-10 21:24:42] 候选池刷新完成：5638 个唯一项目
+[2026-12-10 21:24:42] 抽选 2026-12-10：MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning, schteppe/cannon.js, goravel/goravel, deployd/deployd, apirrone/Open_Duck_Mini, tlkh/asitop, zanwei/design-dna, BanjoRecomp/BanjoRecomp, StartBootstrap/startbootstrap-simple-sidebar, asc-lab/dotnetcore-microservices-poc
+[2026-12-10 21:24:42] 已保存 data.json（第 95 期，累计 950 条）
+[2026-12-10 21:24:42] index.html 已重新生成

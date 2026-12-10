@@ -1409,6 +1409,21 @@
         "ianhan/BitmapFonts",
         "mmatyas/pegasus-frontend"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "repos": [
+        "MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning",
+        "schteppe/cannon.js",
+        "goravel/goravel",
+        "deployd/deployd",
+        "apirrone/Open_Duck_Mini",
+        "tlkh/asitop",
+        "zanwei/design-dna",
+        "BanjoRecomp/BanjoRecomp",
+        "StartBootstrap/startbootstrap-simple-sidebar",
+        "asc-lab/dotnetcore-microservices-poc"
+      ]
     }
   ]
 }
