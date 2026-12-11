@@ -1424,6 +1424,21 @@
         "StartBootstrap/startbootstrap-simple-sidebar",
         "asc-lab/dotnetcore-microservices-poc"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "repos": [
+        "Comfy-Org/ComfyUI",
+        "Stirling-Tools/Stirling-PDF",
+        "hoppscotch/hoppscotch",
+        "pi-hole/pi-hole",
+        "HKUDS/nanobot",
+        "andrewekhalel/MLQuestions",
+        "google-deepmind/alphageometry",
+        "volatilityfoundation/volatility3",
+        "iiab/iiab",
+        "ravendevteam/talon"
+      ]
     }
   ]
 }
