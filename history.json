@@ -1454,6 +1454,21 @@
         "androiddevnotes/awesome-android-learning-resources",
         "onokumus/metismenu"
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "repos": [
+        "nginx-proxy/nginx-proxy",
+        "xiaolai/the-craft-of-selfteaching",
+        "kyleneideck/BackgroundMusic",
+        "hashicorp/nomad",
+        "GrindGold/pdf",
+        "doctrine/DoctrineBundle",
+        "quickfix/quickfix",
+        "AI-FanGe/Microduck-build-tutorial",
+        "benchflow-ai/skillsbench",
+        "J-D-K/JKSV"
+      ]
     }
   ]
 }
