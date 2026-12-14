@@ -1469,6 +1469,21 @@
         "benchflow-ai/skillsbench",
         "J-D-K/JKSV"
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "repos": [
+        "xai-org/grok-1",
+        "wg/wrk",
+        "segment-boneyard/nightmare",
+        "uNetworking/uWebSockets",
+        "cloudflare/cloudflared",
+        "orhanobut/dialogplus",
+        "logpai/logparser",
+        "NVlabs/curobo",
+        "reactnativecn/react-native-update",
+        "CaviraOSS/PageLM"
+      ]
     }
   ]
 }
