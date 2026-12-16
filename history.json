@@ -1488,16 +1488,16 @@
     {
       "date": "2026-12-16",
       "repos": [
-        "vinta/awesome-python",
-        "lllyasviel/Fooocus",
-        "mpv-player/mpv",
-        "picocss/pico",
-        "BlueHeisenberg/SCSKiller",
-        "awslabs/aidlc-workflows",
-        "not-fl3/macroquad",
-        "royshil/obs-backgroundremoval",
-        "WhiteTowerAI/ohmygame",
-        "shomali11/go-interview"
+        "rasbt/LLMs-from-scratch",
+        "ngosang/trackerslist",
+        "babysor/MockingBird",
+        "XingangPan/DragGAN",
+        "infinitered/ignite",
+        "RyanCodrai/turbovec",
+        "Billionmail/BillionMail",
+        "CesiumGS/cesium",
+        "nashtech-garage/yas",
+        "run-llama/notebookllama"
       ]
     }
   ]
