@@ -1499,6 +1499,21 @@
         "nashtech-garage/yas",
         "run-llama/notebookllama"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "repos": [
+        "grpc/grpc",
+        "agentscope-ai/agentscope",
+        "trycua/cua",
+        "mlabonne/llm-datasets",
+        "serenakeyitan/awesome-notebookLM-prompts",
+        "mdnice/markdown-nice",
+        "meta-recsys/generative-recommenders",
+        "BookracyFOS/bookracy",
+        "AndrewRadev/splitjoin.vim",
+        "westpoint-io/mimik"
+      ]
     }
   ]
 }
