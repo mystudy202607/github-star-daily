@@ -1514,6 +1514,21 @@
         "AndrewRadev/splitjoin.vim",
         "westpoint-io/mimik"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "repos": [
+        "WerWolv/ImHex",
+        "shadowsocks/shadowsocks-android",
+        "algerkong/AlgerMusicPlayer",
+        "microsoft/Swin-Transformer",
+        "zziz/pwc",
+        "xugaoyi/vuepress-theme-vdoing",
+        "makenotion/notion-mcp-server",
+        "derbyjs/derby",
+        "hackerschoice/gsocket",
+        "NVlabs/RADIO"
+      ]
     }
   ]
 }

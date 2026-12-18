@@ -392,3 +392,12 @@
 [2026-12-17 12:53:52] 抽选 2026-12-17：grpc/grpc, agentscope-ai/agentscope, trycua/cua, mlabonne/llm-datasets, serenakeyitan/awesome-notebookLM-prompts, mdnice/markdown-nice, meta-recsys/generative-recommenders, BookracyFOS/bookracy, AndrewRadev/splitjoin.vim, westpoint-io/mimik
 [2026-12-17 12:53:52] 已保存 data.json（第 101 期，累计 1010 条）
 [2026-12-17 12:53:53] index.html 已重新生成
+[2026-12-18 12:13:50] 开始刷新候选池...
+[2026-12-18 12:14:37] 区间 stars:>20000：候选池累计 5642 个
+[2026-12-18 12:15:28] 区间 stars:5000..20000：候选池累计 5658 个
+[2026-12-18 12:16:21] 区间 stars:2000..5000：候选池累计 5699 个
+[2026-12-18 12:17:15] 区间 stars:800..2000：候选池累计 5775 个
+[2026-12-18 12:17:15] 候选池刷新完成：5775 个唯一项目
+[2026-12-18 12:17:15] 抽选 2026-12-18：WerWolv/ImHex, shadowsocks/shadowsocks-android, algerkong/AlgerMusicPlayer, microsoft/Swin-Transformer, zziz/pwc, xugaoyi/vuepress-theme-vdoing, makenotion/notion-mcp-server, derbyjs/derby, hackerschoice/gsocket, NVlabs/RADIO
+[2026-12-18 12:17:15] 已保存 data.json（第 102 期，累计 1020 条）
+[2026-12-18 12:17:15] index.html 已重新生成
