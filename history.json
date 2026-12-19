@@ -1529,6 +1529,21 @@
         "hackerschoice/gsocket",
         "NVlabs/RADIO"
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "repos": [
+        "openai/openai-cookbook",
+        "dnshe/DNSHE-FreeDomains",
+        "eythaann/Seelen-UI",
+        "hemanth/functional-programming-jargon",
+        "video-dev/hls.js",
+        "desandro/masonry",
+        "xlenore/ps2-covers",
+        "VonChange/utao",
+        "uzairansaruzi/hermex",
+        "shadowsocks/shadowsocks-gui"
+      ]
     }
   ]
 }
