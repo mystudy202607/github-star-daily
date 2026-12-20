@@ -1544,6 +1544,21 @@
         "uzairansaruzi/hermex",
         "shadowsocks/shadowsocks-gui"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "repos": [
+        "deepfakes/faceswap",
+        "langchain-ai/langgraph",
+        "PrimeIntellect-ai/prime-agent",
+        "Y2Z/monolith",
+        "Tyrrrz/CliWrap",
+        "icip-cas/PPTAgent",
+        "vuejs/rfcs",
+        "orbitersim/orbiter",
+        "openmm/openmm",
+        "trustedsec/CS-Situational-Awareness-BOF"
+      ]
     }
   ]
 }
