@@ -1559,6 +1559,21 @@
         "openmm/openmm",
         "trustedsec/CS-Situational-Awareness-BOF"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "repos": [
+        "fatedier/frp",
+        "rohitg00/ai-engineering-from-scratch",
+        "lencx/ChatGPT",
+        "bradautomates/claude-video",
+        "querydsl/querydsl",
+        "alsnfoiaiofn/niaom",
+        "lava/matplotlib-cpp",
+        "webodf/ViewerJS",
+        "nitefood/asn",
+        "ahegazy0/linux-basics-for-hackers-notes"
+      ]
     }
   ]
 }
