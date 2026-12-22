@@ -1574,6 +1574,21 @@
         "nitefood/asn",
         "ahegazy0/linux-basics-for-hackers-notes"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "repos": [
+        "chrislgarry/Apollo-11",
+        "typicode/husky",
+        "carbon-language/carbon-lang",
+        "tigerless-labs/autoharness",
+        "vriteio/andesine",
+        "hectorm/hblock",
+        "teslamotors/custom-wraps",
+        "elitak/nixos-infect",
+        "iam-veeramalla/GitHub-Actions-Zero-to-Hero",
+        "youseries/urule"
+      ]
     }
   ]
 }
