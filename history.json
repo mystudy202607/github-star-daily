@@ -1604,6 +1604,21 @@
         "AhmadHassan-BTed/MotionShot",
         "google/agentmesh"
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "repos": [
+        "twitter/the-algorithm",
+        "apache/echarts",
+        "hehonghui/awesome-english-ebooks",
+        "redwoodjs/graphql",
+        "liuzhuang13/DenseNet",
+        "nichtdax/awesome-totally-open-chatgpt",
+        "FooIbar/EhViewer",
+        "supermemoryai/markdowner",
+        "adrcotfas/goodtime",
+        "nolanx-ai/nolanx.ai"
+      ]
     }
   ]
 }
