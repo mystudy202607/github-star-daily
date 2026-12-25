@@ -1619,6 +1619,21 @@
         "adrcotfas/goodtime",
         "nolanx-ai/nolanx.ai"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "repos": [
+        "AsyncFuncAI/deepwiki-open",
+        "microsoft/IoT-For-Beginners",
+        "mindfold-ai/Trellis",
+        "Aloxaf/fzf-tab",
+        "yuin/goldmark",
+        "JodaOrg/joda-time",
+        "olekukonko/tablewriter",
+        "actions/setup-java",
+        "chigwell/telegram-mcp",
+        "SemiAnalysisAI/InferenceX"
+      ]
     }
   ]
 }

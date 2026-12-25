@@ -419,3 +419,12 @@
 [2026-12-24 13:07:44] 抽选 2026-12-24：twitter/the-algorithm, apache/echarts, hehonghui/awesome-english-ebooks, redwoodjs/graphql, liuzhuang13/DenseNet, nichtdax/awesome-totally-open-chatgpt, FooIbar/EhViewer, supermemoryai/markdowner, adrcotfas/goodtime, nolanx-ai/nolanx.ai
 [2026-12-24 13:07:44] 已保存 data.json（第 108 期，累计 1080 条）
 [2026-12-24 13:07:44] index.html 已重新生成
+[2026-12-25 12:53:55] 开始刷新候选池...
+[2026-12-25 12:54:41] 区间 stars:>20000：候选池累计 5778 个
+[2026-12-25 12:55:28] 区间 stars:5000..20000：候选池累计 5792 个
+[2026-12-25 12:56:19] 区间 stars:2000..5000：候选池累计 5825 个
+[2026-12-25 12:57:07] 区间 stars:800..2000：候选池累计 5890 个
+[2026-12-25 12:57:07] 候选池刷新完成：5890 个唯一项目
+[2026-12-25 12:57:07] 抽选 2026-12-25：AsyncFuncAI/deepwiki-open, microsoft/IoT-For-Beginners, mindfold-ai/Trellis, Aloxaf/fzf-tab, yuin/goldmark, JodaOrg/joda-time, olekukonko/tablewriter, actions/setup-java, chigwell/telegram-mcp, SemiAnalysisAI/InferenceX
+[2026-12-25 12:57:07] 已保存 data.json（第 109 期，累计 1090 条）
+[2026-12-25 12:57:07] index.html 已重新生成
