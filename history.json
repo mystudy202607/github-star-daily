@@ -1634,6 +1634,21 @@
         "chigwell/telegram-mcp",
         "SemiAnalysisAI/InferenceX"
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "repos": [
+        "trpc/trpc",
+        "go-gorm/gorm",
+        "aristocratos/btop",
+        "square/cubism",
+        "humanlayer/skills",
+        "mbnuqw/sidebery",
+        "IRS-Public/direct-file",
+        "kenryu42/cc-safety-net",
+        "microsoft/vscode-eslint",
+        "illacceptanything/illacceptanything"
+      ]
     }
   ]
 }
