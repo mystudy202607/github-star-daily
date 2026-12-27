@@ -1649,6 +1649,21 @@
         "microsoft/vscode-eslint",
         "illacceptanything/illacceptanything"
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "repos": [
+        "facebookresearch/segment-anything",
+        "etcd-io/etcd",
+        "directus/directus",
+        "babysor/UniversalThroat",
+        "xbtlin/ai-berkshire",
+        "Qv2ray/Qv2ray",
+        "virgili0/Virgilio",
+        "termux/termux-x11",
+        "Downvid/downvid",
+        "gaitco/quran-database"
+      ]
     }
   ]
 }
