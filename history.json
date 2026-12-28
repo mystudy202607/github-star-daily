@@ -1664,6 +1664,21 @@
         "Downvid/downvid",
         "gaitco/quran-database"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "repos": [
+        "reactos/reactos",
+        "duixcom/Duix-Avatar",
+        "lwouis/alt-tab-macos",
+        "zotero/zotero",
+        "prowler-cloud/prowler",
+        "open-sdr/openwifi",
+        "dankamongmen/notcurses",
+        "BishopFox/jsluice",
+        "kbrsh/wing",
+        "BenjaminAster/CSS-Minecraft"
+      ]
     }
   ]
 }
