@@ -1679,6 +1679,21 @@
         "kbrsh/wing",
         "BenjaminAster/CSS-Minecraft"
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "repos": [
+        "huginn/huginn",
+        "microsoft/WSL",
+        "louis-e/arnis",
+        "openzipkin/zipkin",
+        "go-task/task",
+        "Codeception/Codeception",
+        "Astrosp/Awesome-OSINT-List",
+        "cdk-team/CDK",
+        "pimox/pimox7",
+        "redphx/better-xcloud"
+      ]
     }
   ]
 }
