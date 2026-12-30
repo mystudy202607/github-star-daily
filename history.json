@@ -1694,6 +1694,21 @@
         "pimox/pimox7",
         "redphx/better-xcloud"
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "repos": [
+        "laravel/laravel",
+        "AppFlowy-IO/AppFlowy",
+        "wasp-lang/wasp",
+        "unixorn/awesome-zsh-plugins",
+        "kubesphere/kubesphere",
+        "joe-shenouda/awesome-cyber-skills",
+        "navdeep-G/samplemod",
+        "vercel/next-learn",
+        "keenthemes/reui",
+        "autodiff/autodiff"
+      ]
     }
   ]
 }
