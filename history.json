@@ -1709,6 +1709,21 @@
         "keenthemes/reui",
         "autodiff/autodiff"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "repos": [
+        "rclone/rclone",
+        "GoogleContainerTools/skaffold",
+        "opnsense/core",
+        "SakuraLLM/SakuraLLM",
+        "wiedehopf/tar1090",
+        "huang-sir1/radiology-skills",
+        "SummitKwan/transparent_latent_gan",
+        "LumineResearch/Lumine2",
+        "sierra-research/tau2-bench",
+        "ratpack/ratpack"
+      ]
     }
   ]
 }
