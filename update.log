@@ -446,3 +446,12 @@
 [2026-12-31 13:18:09] 抽选 2026-12-31：rclone/rclone, GoogleContainerTools/skaffold, opnsense/core, SakuraLLM/SakuraLLM, wiedehopf/tar1090, huang-sir1/radiology-skills, SummitKwan/transparent_latent_gan, LumineResearch/Lumine2, sierra-research/tau2-bench, ratpack/ratpack
 [2026-12-31 13:18:09] 已保存 data.json（第 115 期，累计 1150 条）
 [2026-12-31 13:18:09] index.html 已重新生成
+[2027-01-01 13:40:59] 开始刷新候选池...
+[2027-01-01 13:41:44] 区间 stars:>20000：候选池累计 5893 个
+[2027-01-01 13:42:31] 区间 stars:5000..20000：候选池累计 5908 个
+[2027-01-01 13:43:19] 区间 stars:2000..5000：候选池累计 5937 个
+[2027-01-01 13:44:08] 区间 stars:800..2000：候选池累计 6007 个
+[2027-01-01 13:44:08] 候选池刷新完成：6007 个唯一项目
+[2027-01-01 13:44:08] 抽选 2027-01-01：spring-projects/spring-framework, firstcontributions/first-contributions, ShareX/ShareX, openai/codex-plugin-cc, datawhalechina/easy-vibe, fangzesheng/free-api, UniXNU/UniXNU, modelcontextprotocol/csharp-sdk, nateraw/stable-diffusion-videos, farion1231/Way-to-ChatGPT-Plus
+[2027-01-01 13:44:08] 已保存 data.json（第 116 期，累计 1160 条）
+[2027-01-01 13:44:08] index.html 已重新生成

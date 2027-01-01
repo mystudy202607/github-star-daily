@@ -1724,6 +1724,21 @@
         "sierra-research/tau2-bench",
         "ratpack/ratpack"
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "repos": [
+        "spring-projects/spring-framework",
+        "firstcontributions/first-contributions",
+        "ShareX/ShareX",
+        "openai/codex-plugin-cc",
+        "datawhalechina/easy-vibe",
+        "fangzesheng/free-api",
+        "UniXNU/UniXNU",
+        "modelcontextprotocol/csharp-sdk",
+        "nateraw/stable-diffusion-videos",
+        "farion1231/Way-to-ChatGPT-Plus"
+      ]
     }
   ]
 }
