@@ -1739,6 +1739,21 @@
         "nateraw/stable-diffusion-videos",
         "farion1231/Way-to-ChatGPT-Plus"
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "repos": [
+        "payloadcms/payload",
+        "VectifyAI/PageIndex",
+        "praydog/UEVR",
+        "pass-with-high-score/universal-installer",
+        "awolfly9/IPProxyTool",
+        "P4nda0s/IDA-NO-MCP",
+        "aj3423/SpamBlocker",
+        "snowarch/iNiR",
+        "deusyu/translate-book",
+        "jondonas/linux-exploit-suggester-2"
+      ]
     }
   ]
 }
